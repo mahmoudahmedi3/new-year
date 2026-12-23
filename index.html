@@ -132,8 +132,13 @@ $("no").onclick = () => {
   $("no").style.transform = `translate(${Math.random()*200-100}px,${Math.random()*80}px)`;
   $("reply").textContent = "مفيش تفكير في الموضوع ده 😄";
 };
-$("yes").onclick = () => { $("reply").textContent = "كنت عارف ❤️"; $("no").hidden = true; burst(); burst(); };
-
+$("yes").onclick = () => {
+  $("reply").style.whiteSpace = "pre-line";
+  $("reply").textContent = "كنت عارف ❤️\nفي انتظار 27/07/2027";
+  $("no").hidden = true;
+  burst();
+  burst();
+};
 const cv = $("fx"), x = cv.getContext("2d");
 let parts = [], W, H;
 function size() { W = cv.width = innerWidth; H = cv.height = innerHeight; }
